@@ -1,0 +1,11 @@
+.chemiButtoni{
+    width: 200px;
+    height: 50px;
+    background-color: red;
+}
+
+.alertButton{
+    width: 100px;
+    height: 100px;
+    background-color: darkblue;
+}
